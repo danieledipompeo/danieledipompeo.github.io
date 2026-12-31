@@ -13,6 +13,24 @@ Research Projects
 Current Active Projects
 =======================
 
+PRESERVE – National Project (2027 – 2030)
+-----------------------------------------
+
+**Title:** PRESERVE: Preserving developer intent in trustworthy AI-assisted software engineering
+
+**Role:** Member of the Local team
+
+**Funding:** Italian Ministry of University and Research (MUR), PRIN 2026, Prot. 2026PT85XP
+
+**Total budget:** €1,200,000
+
+**Local budget:** €200,000
+
+**Description:** 
+As developers increasingly tell AI agents what they want rather than writing the code themselves, PRESERVE makes developer intent a first-class engineering artifact. The project aims to capture, formalize, verify and optimize intent across the software lifecycle, with continuous human oversight, following an iterative loop of capture, formalization, verification, and optimization and evolution.
+
+**Website:** https://preserve-prin26.github.io
+
 SoBigData - Implementation Phase – European Project (2026 – 2029)
 -----------------------------------------------------------------
 
