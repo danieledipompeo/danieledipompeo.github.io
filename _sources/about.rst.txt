@@ -122,6 +122,9 @@ Tool Development
 **Java Modelling Tools (JMT)**
 Main maintainer of `Java Modelling Tools <https://java-modelling-tools.github.io/>`_, an open-source suite for performance evaluation, capacity planning and workload characterization based on queueing network models.
 
+**EASIER**
+Co-developed EASIER, an evolutionary tool for multi-objective software architecture refactoring (ICSA 2018), which searches for architectural model alternatives that balance multiple quality objectives.
+
 **PADRE Refactoring Tool**
 Developed and integrated a refactoring tool guided by non-functional properties into the MegaM@Rt2 project toolbox, enabling automated software architecture improvements.
 
