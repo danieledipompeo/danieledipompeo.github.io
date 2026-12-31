@@ -65,10 +65,11 @@ Research Leadership
 
 - **MEDITATE (2024-2026):** Task Leader for ADAS testing meta-model definition and co-simulation platform interoperability
 - **RECHARGE (2023-2025):** Co-Supervisor of PhD student and research fellow activities in performance regression analysis
-- **SoBigData.it (2020-2023):** Task Leader for research contribution to Virtual Laboratories
+- **SoBigData-IP (2026-2029):** Member of the local team in the `SoBigData Implementation Phase <https://ip.sobigdata.eu/>`_ of the European research infrastructure
 
 **Completed Project Contributions:**
 
+- **SoBigData.it (2020-2023):** Task Leader for research contribution to Virtual Laboratories
 - **MegaM@Rt2 (2017-2020):** Task Leader for unified metamodel development and tool integration
 - **EMERGE-Navigation (2019-2023):** Co-responsible for non-functional requirements definition and validation
 
