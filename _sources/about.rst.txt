@@ -136,7 +136,7 @@ Student Supervision
 
 I have supervised over **20 thesis projects** spanning topics from performance analysis of microservices architectures to energy consumption in functional programming languages. My supervision covers:
 
-- **PhD Supervision:** Currently supervising doctoral research on software refactoring impact on performance and energy consumption
+- **PhD Supervision:** Currently supervising doctoral research on model-based testing for ADAS, software refactoring impact on performance and energy consumption, and performance regression analysis; co-supervised one PhD student to completion (clinical data analysis for AI-driven therapy recommendation). See :ref:`student supervision <supervision>`.
 - **Master's Thesis:** Supervision of advanced topics in performance engineering, ADAS systems, and software architecture optimization  
 - **Bachelor's Thesis:** Guidance on foundational software engineering and performance analysis topics
 

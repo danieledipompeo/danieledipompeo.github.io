@@ -1,15 +1,18 @@
 .. _supervision:
 
-PhD Supervision
-===============
+Student Supervision
+===================
 
 .. cv-start
 
+PhD Students
+------------
+
 Current PhD Students
---------------------
+~~~~~~~~~~~~~~~~~~~~
 
 Ayaz Ahmed
-~~~~~~~~~~
+^^^^^^^^^^
 
 | **PhD Cycle:** XLI
 | **Research Topic:** Model-based testing for Advanced Driving Assistance Systems
@@ -19,7 +22,7 @@ Ayaz Ahmed
 | **Funding:** `PRIN 2022 MEDITATE <https://meditate-project.github.io/index.html>`_
 
 Mohammad Waheed Khan
-~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^
 
 | **PhD Cycle:** XXXIX
 | **Research Topic:** Investigating the Impact of Software Refactoring on Performance and Energy Consumption
@@ -31,7 +34,7 @@ Mohammad Waheed Khan
   6-month research stay at University College Dublin under co-supervision of Prof. Liliana Pasquale (https://lpasquale.github.io/)
 
 Idrees Ahmad
-~~~~~~~~~~~~
+^^^^^^^^^^^^
 
 | **PhD Cycle:** XXXIX
 | **Research Topic:** Performance regression analysis and automated testing frameworks
@@ -40,26 +43,30 @@ Idrees Ahmad
 | **Period:** May 1, 2024 – present
 | **Funding:** University of L'Aquila
 
+Former PhD Students
+~~~~~~~~~~~~~~~~~~~
+
 Payel Patra
-~~~~~~~~~~~
+^^^^^^^^^^^
 
 | **PhD Cycle:** XXXVIII
 | **Research Topic:** Clinical Data Analysis for AI-Driven Therapy Recommendation
 | **Institution:** University of L'Aquila – Department of Engineering, Information Science, and Mathematics
 | **Role:** Co-Supervisor
 | **Period:** November 1, 2022 – December 31, 2025
+| **Status:** Ph.D. awarded
 | **Funding:** `SoBigData.it <https://sobigdata.it/>`_
 
 Post-doctoral Research Supervision
-==================================
+----------------------------------
 
 Master's and Bachelor's Thesis Supervision
-==========================================
+------------------------------------------
 
 .. MSc: 4, BSc: 16
 
 2026
-----
+~~~~
 
 * [BSc] **Massimo Di Pietrantonio** - University of L'Aquila (expected July 2026)
 
@@ -80,7 +87,7 @@ Master's and Bachelor's Thesis Supervision
   *URL:* `https://tesionline.univaq.it/handle/20.500.12319/26888 <https://tesionline.univaq.it/handle/20.500.12319/26888>`_
 
 2025
-----
+~~~~
 
 * [BSc] **Manuel Di Cresce** - University of L'Aquila (October 2025)
 
@@ -101,7 +108,7 @@ Master's and Bachelor's Thesis Supervision
   *URL:* `https://tesionline.univaq.it/handle/20.500.12319/20095 <https://tesionline.univaq.it/handle/20.500.12319/20095>`_
 
 2024
-----
+~~~~
 
 * [BSc] **Alessandro Di Giacomo** - University of L'Aquila (December 2024)
 
@@ -140,7 +147,7 @@ Master's and Bachelor's Thesis Supervision
   *URL:* `https://tesionline.univaq.it/handle/20.500.12319/19460 <https://tesionline.univaq.it/handle/20.500.12319/19460>`_
 
 2023
-----
+~~~~
 
 * [BSc] **Alessandro Sablone** - University of L'Aquila (July 2023)
 
@@ -155,7 +162,7 @@ Master's and Bachelor's Thesis Supervision
   *URL:* `https://tesionline.univaq.it/handle/20.500.12319/10202 <https://tesionline.univaq.it/handle/20.500.12319/10202>`_
 
 2022
-----
+~~~~
 
 * [BSc] **Michele Intrevado** - University of L'Aquila (March 2022)
 
@@ -164,7 +171,7 @@ Master's and Bachelor's Thesis Supervision
   *URL:* `https://tesionline.univaq.it/handle/20.500.12319/6223 <https://tesionline.univaq.it/handle/20.500.12319/6223>`_
 
 2021
-----
+~~~~
 
 * [BSc] **Enrico Simone Adamelli** - University of L'Aquila (December 2021)
 
@@ -179,7 +186,7 @@ Master's and Bachelor's Thesis Supervision
   *URL:* `https://tesionline.univaq.it/handle/20.500.12319/2301 <https://tesionline.univaq.it/handle/20.500.12319/2301>`_
 
 2020
-----
+~~~~
 
 * [BSc] **Natan Cieplinski** - University of L'Aquila (October 2020)
 
@@ -188,7 +195,7 @@ Master's and Bachelor's Thesis Supervision
   *URL:* `https://tesionline.univaq.it/handle/20.500.12319/1731 <https://tesionline.univaq.it/handle/20.500.12319/1731>`_
 
 2018
-----
+~~~~
 
 * [MSc] **Marisa Fallone** - University of L'Aquila (November 2018)
 
