@@ -117,6 +117,9 @@ Development of a comprehensive framework leveraging static analysis and search-b
 
 **Website:** https://recharge-project.github.io
 
+Completed Projects
+==================
+
 SoBigData.it – European Infrastructure (2020 – 2023)
 ----------------------------------------------------
 
@@ -141,9 +144,6 @@ Enhancement of interdisciplinary research capabilities on social complexity thro
 - Support Objective 2.2: Virtual Research Laboratories dissemination
 
 **Website:** http://sobigdata.it/
-
-Completed Projects
-==================
 
 EMERGE-Navigation – National Project (2019 – 2023)
 --------------------------------------------------
