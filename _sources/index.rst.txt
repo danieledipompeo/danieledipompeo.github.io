@@ -35,6 +35,7 @@ Contacts:
    committee
    speaker
    teaching
+   student_supervision
    experience
    projects
    blog

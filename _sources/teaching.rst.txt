@@ -50,6 +50,26 @@ Students completing this course will be able to:
 - Collaborate effectively in agile development teams
 - Manage project timelines and deliverables using agile tools
 
+.. _programming_laboratory_exercises:
+
+Programming Laboratory Exercise Sessions
+========================================
+
+**Role:** Exercise Instructor
+
+**Course:** *Esercitazioni di Laboratorio di Programmazione*
+
+**Audience:** First-year students
+
+**Academic Years:**
+
+* **2026/2027** - 24 hours of teaching
+
+Course Description
+------------------
+
+Exercise sessions supporting the first-year programming laboratory, in which I proposed additional exercises to consolidate the topics covered in class.
+
 .. _software_quality_engineering:
 
 Software Quality Engineering
@@ -96,9 +116,3 @@ Advanced Verification and Validation
 - Co-simulation validation techniques
 - Performance and reliability validation
 - Performance testing in CI/CD pipelines
-
-.. toctree::
-   :maxdepth: 1
-   :caption: Student Supervision:
-
-   student_supervision
