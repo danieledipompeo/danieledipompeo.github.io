@@ -9,6 +9,11 @@ Invited Talks
 ^^^^^^^^^^^^^
 
 * |
+  | *Beyond Performance Optimization: Software Architecture in the Age of Coding Agents*,
+  | SySMA Research Unit Seminar Series, IMT School for Advanced Studies Lucca, invited by Emilio Incerto,
+  | (Lucca December 16, 2026)
+
+* |
   | *Quality-centric Continuous Software Engineering*,
   | University of Hamburg, invited by Andrè van Hoorn,
   | (Virtual April 19, 2022)

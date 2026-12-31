@@ -292,6 +292,15 @@ Program committees
 * | *Demo Evaluation Committee --- International Conference on Pervasive Computing and Communications (PerCom 2020)*
   | https://percom.org/
 
+PhD Thesis Examination
+^^^^^^^^^^^^^^^^^^^^^^
+
+2026
+++++++++++++++
+
+* | **External Reviewer and Committee Member**, IMT School for Advanced Studies Lucca
+  | Marco Zamponi, *Safety Assurance of Cyber-Physical Systems: A Constraint-Based Reasoning Approach Across their Life Cycle*
+
 Reviewer for Journals
 ^^^^^^^^^^^^^^^^^^^^^
 
