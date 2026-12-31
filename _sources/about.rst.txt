@@ -119,6 +119,9 @@ Research Methodologies
 Tool Development
 ----------------
 
+**Java Modelling Tools (JMT)**
+Main maintainer of `Java Modelling Tools <https://java-modelling-tools.github.io/>`_, an open-source suite for performance evaluation, capacity planning and workload characterization based on queueing network models.
+
 **PADRE Refactoring Tool**
 Developed and integrated a refactoring tool guided by non-functional properties into the MegaM@Rt2 project toolbox, enabling automated software architecture improvements.
 
